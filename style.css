@@ -1,0 +1,96 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+/* Calculator box */
+.calculator{
+background:#1e1e2f;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+width:300px;
+text-align:center;
+}
+
+.calculator h2{
+color:white;
+margin-bottom:15px;
+backdrop-filter: blur(10px);
+}
+
+/* Display screen */
+#display{
+width:100%;
+height:60px;
+font-size:22px;
+text-align:right;
+padding:10px;
+margin-bottom:15px;
+border:none;
+border-radius:10px;
+background:#2c2c3f;
+color:#00ffcc;
+}
+
+/* Buttons grid */
+.buttons{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+}
+
+/* Default buttons */
+button{
+height:55px;
+font-size:18px;
+border:none;
+border-radius:12px;
+background:#3a3a55;
+color:white;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#4a4a70;
+}
+
+/* Operator buttons */
+.operator{
+background:#ff9800;
+}
+
+.operator:hover{
+background:#fb8c00;
+}
+
+/* Equal button */
+.equal{
+background:#00c853;
+color:white;
+}
+
+.equal:hover{
+background:#00b248;
+}
+
+/* Clear button */
+.clear{
+background:#ff5252;
+}
+
+.clear:hover{
+background:#e53935;
+}
